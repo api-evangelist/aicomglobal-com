@@ -111,33 +111,46 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Aicomglobal Com Agentic Access](https://apis.io/agentic-access/aicomglobal-com/aicomglobal-com-agentic-access/)
+- [aicomglobal Agentic Access](https://apis.io/agentic-access/aicomglobal-com/aicomglobal-com-agentic-access/)
 
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Aicomglobal Com Openapi Overlay](https://apis.io/overlays/aicomglobal-com/aicomglobal-com-openapi-overlay/)
+- [aicomglobal Openapi Overlay](https://apis.io/overlays/aicomglobal-com/aicomglobal-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [aicomglobal API Rules](https://apis.io/rules/aicomglobal-com/aicomglobal-com-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aicomglobal Com Authentication](https://apis.io/security/aicomglobal-com/aicomglobal-com-authentication/)
-- [Aicomglobal Com Domain Security](https://apis.io/security/aicomglobal-com/aicomglobal-com-domain-security/)
-- [Aicomglobal Com Vulnerability Disclosure](https://apis.io/security/aicomglobal-com/aicomglobal-com-vulnerability-disclosure/)
+- [aicomglobal Authentication](https://apis.io/security/aicomglobal-com/aicomglobal-com-authentication/)
+- [aicomglobal Domain Security](https://apis.io/security/aicomglobal-com/aicomglobal-com-domain-security/)
+- [aicomglobal Vulnerability Disclosure](https://apis.io/security/aicomglobal-com/aicomglobal-com-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Aicomglobal Com Plans Pricing](https://apis.io/plans/aicomglobal-com/aicomglobal-com-plans-pricing/)
+- [aicomglobal Plans Pricing](https://apis.io/plans/aicomglobal-com/aicomglobal-com-plans-pricing/)
+- [aicomglobal Price Estimates](https://apis.io/plans/aicomglobal-com/aicomglobal-com-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aicomglobal Com Rate Limits](https://apis.io/rate-limits/aicomglobal-com/aicomglobal-com-rate-limits/)
+- [aicomglobal Rate Limits](https://apis.io/rate-limits/aicomglobal-com/aicomglobal-com-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [aicomglobal Finops](https://apis.io/finops/aicomglobal-com/aicomglobal-com-finops/)
 
 ## Where to find this API
 
@@ -157,18 +170,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 62.2** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.2** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 49.6 |
-| Contract governance | 18.2 |
-| Operational transparency | 76.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 69.0 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 76.3 |
+| Access clarity | 68.1 |
 
-**Agent readiness 43.8** — agent-ready (gated down from agent-native)
+**Agent readiness 42.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -193,6 +206,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 46.1** — Horizontal (data, software, accessibility, platform)
 
